@@ -1,0 +1,17 @@
+target/
+*.war
+*.class
+nbproject/private/
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+datasets/
+*.pt
+*.pth
+*.h5
+*.keras
+*.log
+__pycache__/
+.ipynb_checkpoints/

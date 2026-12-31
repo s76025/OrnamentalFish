@@ -1,0 +1,28 @@
+# Maven build files
+target/
+*.war
+*.class
+
+# IDE files
+nbproject/private/
+.vscode/
+.idea/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Machine learning files
+datasets/
+*.pt
+*.pth
+*.h5
+*.keras
+
+# Temporary files
+*.log
+__pycache__/
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
